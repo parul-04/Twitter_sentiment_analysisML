@@ -87,7 +87,7 @@ https://www.kaggle.com/datasets/kazanova/sentiment140
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/Twitter-Sentiment-Analysis.git
+git clone https://github.com/parul-04
 cd Twitter-Sentiment-Analysis
 ```
 
@@ -197,6 +197,6 @@ Contributions are welcome.
 Master's Student in AI & Machine Learning  
 Technical University of Darmstadt
 
-LinkedIn: https://www.linkedin.com/in/your-linkedin/
+LinkedIn: https://www.linkedin.com/in/parul-bawa/
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/parul-04
